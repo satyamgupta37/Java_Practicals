@@ -25,6 +25,6 @@ public class practical1f {
         double percentage= total/5.0;
 
         System.out.println("Total Marks is:" +total);
-        System.out.println("Percentage:" +percentage);
+        System.out.println("Percentage:" +percentage +"%");
     }
 }
