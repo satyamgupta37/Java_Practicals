@@ -8,7 +8,7 @@ public class practical1d {
         int amount= (int) price;
 
         System.out.println("Original Integer:" +number);
-        System.out.println("After Impicit Casting:" +value);
+        System.out.println("After Implicit Casting:" +value);
 
         System.out.println("Original Double:" +price);
         System.out.println("After Expicit Casting:" +amount);
