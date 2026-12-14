@@ -11,6 +11,6 @@ public class practical1d {
         System.out.println("After Implicit Casting:" +value);
 
         System.out.println("Original Double:" +price);
-        System.out.println("After Expicit Casting:" +amount);
+        System.out.println("After Explicit Casting:" +amount);
     }
 }
