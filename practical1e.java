@@ -1,6 +1,6 @@
 public class practical1e {
     public static void main(String[] args) {
-    String studentname="Satyam";
+    String studentname="Satyam Gupta";
 
     int subject1=80;
     int subject2=90;
