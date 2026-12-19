@@ -24,6 +24,7 @@ public class practical2d {
                 System.out.println("Saturday");
                 break;
              case 7:
+
 System.out.println("Sunday");
                 break;
              default:
